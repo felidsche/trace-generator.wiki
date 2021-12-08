@@ -1,2 +1,2 @@
 - add compression flag
-- option to add more columns
+- option to add more columns from the original trace
