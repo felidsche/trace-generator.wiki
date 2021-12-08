@@ -1,1 +1,2 @@
 - add compression flag
+- option to add more columns
